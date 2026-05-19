@@ -1,0 +1,7 @@
+amzl/
+New folder/
+dataset/
+*.zip
+*.csv
+.env
+__pycache__/
